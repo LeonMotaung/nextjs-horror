@@ -1,0 +1,7 @@
+CHUNK ANALYSIS REPORT
+============================================================
+
+Server Actions: 0
+RSC References: 1
+Suspicious Patterns: 0
+Module Exports: 0
