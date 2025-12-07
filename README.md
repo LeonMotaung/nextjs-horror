@@ -490,10 +490,10 @@ This software is provided "as is" without warranty of any kind. Use at your own 
 
 **Security Researcher**
 
-- 🌐 Portfolio: [Your Portfolio]
-- 💼 LinkedIn: [Your LinkedIn]
-- 🐦 Twitter: [Your Twitter]
-- 📧 Email: [Your Email]
+- 🌐 Portfolio: leonmotaung
+- 💼 LinkedIn: https://za.linkedin.com/in/leonmotaung
+- 🐦 Twitter: https://x.com/leonmotaungdev
+- 📧 Email: smetchappy@gmail.com
 
 ---
 
